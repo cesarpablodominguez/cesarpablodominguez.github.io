@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cesarpablodominguez.github.io/sitemap.xml

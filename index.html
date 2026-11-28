@@ -4,7 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>César Pablo Domínguez Prieto</title>
+  <title>César Pablo Domínguez Prieto | Portal</title>
+  <link rel="canonical" href="https://cesarpablodominguez.github.io/">
 
   <meta
     name="description"
@@ -82,7 +83,7 @@
       font-weight: 400;
       line-height: 1.04;
       letter-spacing: -0.025em;
-      white-space: nowrap;
+      white-space: normal;
     }
 
     .subtitle {
@@ -91,7 +92,7 @@
       line-height: 1.4;
       letter-spacing: 0.11em;
       text-transform: uppercase;
-      white-space: nowrap;
+      white-space: normal;
     }
 
     .subtitle div + div {
@@ -102,7 +103,7 @@
       display: flex;
       gap: 14px;
       flex-wrap: wrap;
-      margin-top: 34px;
+      margin-top: 12px;
     }
 
     .enter {
@@ -218,6 +219,13 @@
         height: 65vh;
       }
     }
+  
+    .entry-label {font: 600 .72rem/1.5 Arial, sans-serif; letter-spacing:.08em; text-transform:uppercase; margin-top:28px; color:#35483d;}
+    .lab-entry .enter {margin-top:12px;}
+    .enter {border-color:#35483d;color:#35483d;letter-spacing:.07em;}
+    .enter:hover {background:#35483d;color:#f7f5f0;}
+    a:focus-visible {outline:3px solid #966b49;outline-offset:4px;}
+    @media(min-width:851px){.home-image{height:auto;min-height:100vh;} .home-text{padding:5vw 4vw 5vw 5vw;} h1{font-size:clamp(2.5rem,3.8vw,4.7rem);}}
   </style>
 </head>
 
@@ -244,18 +252,23 @@
 
       </div>
 
+      <div class="entry-label">Web académica / <span lang="en">Academic website</span></div>
       <div class="language-entry">
 
-        <a class="enter" href="en/">
-          Enter website
+        <a class="enter" href="en/index.html" hreflang="en" lang="en">
+          Academic website · English
         </a>
 
-        <a class="enter" href="gl/">
-          Acceda á páxina web
+        <a class="enter" href="gl/index.html" hreflang="gl">
+          Web académica · Galego
         </a>
 
       </div>
 
+      <div class="lab-entry">
+        <div class="entry-label">Laboratorio / <span lang="en">Laboratory</span></div>
+        <a class="enter" href="https://sentidinholab.github.io/">SENTIDIÑO ↗</a>
+      </div>
       <div class="social-links">
 
         <!-- LinkedIn -->
